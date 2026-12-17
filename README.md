@@ -55,13 +55,6 @@ I also discovered that it may be best to have team members focus on particular a
 
 ---
 
-## Contact
-
-Alex Murillo - alex.d.murillo@protonmail.com
-<br>
-<a href="https://www.linkedin.com/in/alexdmurillo/"><img alt="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-brightgreen"></a>
-
-
 
 
 
